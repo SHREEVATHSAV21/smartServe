@@ -85,7 +85,7 @@ export function CtaAndFooter({ onViewSampleCsv }: CtaAndFooterProps) {
                 quantities.
               </p>
               <p className="font-mono text-xs text-[#12372A] font-medium pt-1">
-                Team BiriyaniByte · SANKALP 2.0 | MVGR College of Engineering (A)
+                Team DataDucks · SANKALP 2.0 | MVGR College of Engineering (A)
               </p>
             </div>
 

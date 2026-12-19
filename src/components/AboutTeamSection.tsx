@@ -1,7 +1,7 @@
 import React from 'react';
 import { TEAM_MEMBERS } from '../data/demoData';
 
-function BiriyaniByteMotif() {
+function DataDucksMotif() {
   return (
     <svg
       width="320"
@@ -36,7 +36,7 @@ export function AboutTeamSection() {
     >
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-3xl bg-[#12372A] px-6 py-10 sm:px-10 sm:py-14 lg:px-14 lg:py-16 text-[#FFF9EF]">
-          <BiriyaniByteMotif />
+          <DataDucksMotif />
 
           <div className="relative z-10 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
             <div className="max-w-2xl">
@@ -44,7 +44,7 @@ export function AboutTeamSection() {
                 07 / ABOUT THE TEAM
               </p>
               <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#FFF9EF]">
-                Built by BiriyaniByte.
+                Built by DataDucks.
               </h2>
               <p className="mt-3 text-base leading-relaxed text-[#FFF9EF]/80">
                 SmartServe is a SANKALP 2.0 hackathon project created at MVGR

@@ -1,6 +1,6 @@
 {
   "name": "SmartServe",
-  "description": "An intelligent canteen demand-forecasting and food-waste-reduction platform built by BiriyaniByte for SANKALP 2.0 (SK-DE-03).",
+  "description": "An intelligent canteen demand-forecasting and food-waste-reduction platform built by DataDucks for SANKALP 2.0 (SK-DE-03).",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
