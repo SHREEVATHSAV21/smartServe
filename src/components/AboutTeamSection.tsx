@@ -32,7 +32,7 @@ export function AboutTeamSection() {
   return (
     <section
       id="about"
-      className="py-16 sm:py-20 lg:py-24 scroll-mt-16 border-t border-[#E4DDD0]"
+      className="py-16 sm:py-20 lg:py-24 scroll-mt-20 border-t border-[#E4DDD0]"
     >
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-3xl bg-[#12372A] px-6 py-10 sm:px-10 sm:py-14 lg:px-14 lg:py-16 text-[#FFF9EF]">

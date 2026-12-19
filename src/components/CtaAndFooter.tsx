@@ -62,30 +62,69 @@ export function CtaAndFooter({ onViewSampleCsv }: CtaAndFooterProps) {
       {/* Footer */}
       <footer className="border-t border-[#E4DDD0] bg-[#FFF9EF] py-12">
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-8">
-            <div className="space-y-2.5 max-w-sm">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10">
+            {/* Brand column */}
+            <div className="md:col-span-5 space-y-2.5">
               <a
                 href="#home"
-                className="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-[#12372A]"
+                className="inline-flex items-center gap-2.5"
               >
                 <BrandMark />
-                <span>SmartServe</span>
+                <div className="leading-none">
+                  <span className="block text-lg font-bold tracking-tight text-[#12372A]">
+                    SmartServe
+                  </span>
+                  <span className="mt-0.5 block text-[11px] font-medium text-[#556157]">
+                    Intelligent Canteen Management
+                  </span>
+                </div>
               </a>
-              <p className="text-sm font-medium text-[#202820]">
-                Prepare smarter. Waste less. Serve better.
+              <p className="max-w-sm text-sm leading-relaxed text-[#556157]">
+                Prepare smarter. Waste less. Serve better. Explainable demand
+                forecasting built to help campus kitchens plan practical batch
+                quantities.
               </p>
-              <p className="font-mono text-xs text-[#556157]">
-                Built by BiriyaniByte · SANKALP 2.0 | MVGR College of Engineering (A)
+              <p className="font-mono text-xs text-[#12372A] font-medium pt-1">
+                Team BiriyaniByte · SANKALP 2.0 | MVGR College of Engineering (A)
               </p>
             </div>
 
-            <nav aria-label="Footer navigation" className="grid grid-cols-2 sm:grid-cols-3 gap-x-10 gap-y-2.5 text-sm font-medium text-[#556157]">
-              <a href="#home" className="hover:text-[#12372A] transition-colors">Home</a>
-              <a href="#features" className="hover:text-[#12372A] transition-colors">Features</a>
-              <a href="#how-it-works" className="hover:text-[#12372A] transition-colors">How It Works</a>
-              <a href="#insights" className="hover:text-[#12372A] transition-colors">Insights</a>
-              <a href="#pipeline" className="hover:text-[#12372A] transition-colors">Pipeline</a>
-              <a href="#about" className="hover:text-[#12372A] transition-colors">About Us</a>
+            {/* Quick Navigation */}
+            <nav aria-label="Footer quick navigation" className="md:col-span-3">
+              <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#12372A] mb-3">
+                Quick Links
+              </p>
+              <ul className="space-y-2 text-sm text-[#556157]">
+                <li><a href="#home" className="hover:text-[#12372A] transition-colors">Home</a></li>
+                <li><a href="#features" className="hover:text-[#12372A] transition-colors">Features</a></li>
+                <li><a href="#how-it-works" className="hover:text-[#12372A] transition-colors">How It Works</a></li>
+                <li><a href="#simulator" className="hover:text-[#12372A] transition-colors">Dashboard</a></li>
+                <li><a href="#impact" className="hover:text-[#12372A] transition-colors">Impact</a></li>
+                <li><a href="#about" className="hover:text-[#12372A] transition-colors">About Us</a></li>
+              </ul>
+            </nav>
+
+            {/* Core Feature links */}
+            <nav aria-label="Footer core features" className="md:col-span-4">
+              <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#12372A] mb-3">
+                Core Features
+              </p>
+              <ul className="space-y-2 text-sm text-[#556157]">
+                <li><a href="#features" className="hover:text-[#12372A] transition-colors">Demand Forecasting</a></li>
+                <li><a href="#features" className="hover:text-[#12372A] transition-colors">Preparation Planner</a></li>
+                <li><a href="#features" className="hover:text-[#12372A] transition-colors">Waste &amp; Leftover Tracking</a></li>
+                <li><a href="#simulator" className="hover:text-[#12372A] transition-colors">Holiday &amp; Event Multipliers</a></li>
+                <li><a href="#pipeline" className="hover:text-[#12372A] transition-colors">Data Pipeline &amp; Stack</a></li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={onViewSampleCsv}
+                    className="hover:text-[#12372A] transition-colors text-left"
+                  >
+                    Sample CSV Intake Format
+                  </button>
+                </li>
+              </ul>
             </nav>
           </div>
 

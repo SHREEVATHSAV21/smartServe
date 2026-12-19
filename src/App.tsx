@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { ProblemSection } from './components/ProblemSection';
@@ -10,6 +11,8 @@ import { ImpactSection } from './components/ImpactSection';
 import { FaqSection } from './components/FaqSection';
 import { AboutTeamSection } from './components/AboutTeamSection';
 import { CtaAndFooter, CsvIntakeModal } from './components/CtaAndFooter';
+import { BackToTop } from './components/BackToTop';
+import { Reveal } from './components/Reveal';
 import { SAMPLE_CSV_ROWS, type SampleCsvRow } from './data/demoData';
 
 export default function App() {
@@ -29,22 +32,27 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FFF9EF] text-[#202820]">
+      <ScrollProgressBar />
       <Navbar />
       <main>
         <Hero />
-        <ProblemSection />
-        <FeaturesSection
-          onOpenCsvModal={() => setCsvModalOpen(true)}
-          highlightCsv={highlightCsv}
-        />
-        <HowItWorksSection />
-        <SimulatorSection />
-        <PipelineSection />
-        <ImpactSection />
-        <FaqSection />
-        <AboutTeamSection />
+        <Reveal><ProblemSection /></Reveal>
+        <Reveal>
+          <FeaturesSection
+            onOpenCsvModal={() => setCsvModalOpen(true)}
+            highlightCsv={highlightCsv}
+          />
+        </Reveal>
+        <Reveal><HowItWorksSection /></Reveal>
+        <Reveal><SimulatorSection /></Reveal>
+        <Reveal><PipelineSection /></Reveal>
+        <Reveal><ImpactSection /></Reveal>
+        <Reveal><FaqSection /></Reveal>
+        <Reveal><AboutTeamSection /></Reveal>
         <CtaAndFooter onViewSampleCsv={handleViewSampleCsv} />
       </main>
+
+      <BackToTop />
 
       <CsvIntakeModal
         open={csvModalOpen}

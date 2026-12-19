@@ -41,7 +41,7 @@ export function HowItWorksSection() {
   return (
     <section
       id="how-it-works"
-      className="py-16 sm:py-20 lg:py-24 scroll-mt-16 border-t border-[#E4DDD0] bg-[#F5ECDC]/45"
+      className="py-16 sm:py-20 lg:py-24 scroll-mt-20 border-t border-[#E4DDD0] bg-[#F5ECDC]/45"
     >
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
