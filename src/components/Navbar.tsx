@@ -1,7 +1,9 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowRight, Menu, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Menu, X } from 'lucide-react';
+import { GITHUB_REPO_URL } from '../data/demoData';
 import { resolveActiveSection } from '../utils/scroll';
-import { BrandMark } from './BrandMark';
+import { GitHubIcon } from './BrandMark';
+import Logo from './Logo.jsx';
 
 const NAV_LINKS = [
   { id: 'home', label: 'Home', href: '#home' },
@@ -145,21 +147,18 @@ export function Navbar() {
           scrolled ? 'h-[60px]' : 'h-[72px]'
         }`}
       >
-        {/* LEFT: Logo, brand name, and small subtitle */}
+        {/* LEFT: S² Logo, brand name, and small subtitle */}
         <a
           href="#home"
           onClick={() => handleLinkClick('home')}
-          className="flex items-center gap-2.5 whitespace-nowrap shrink-0 rounded-lg py-1"
+          className="inline-flex items-center whitespace-nowrap shrink-0 rounded-lg py-1"
         >
-          <BrandMark />
-          <div className="flex flex-col leading-none">
-            <span className="text-[17px] font-bold tracking-tight text-[#12372A]">
-              SmartServe
-            </span>
-            <span className="mt-0.5 text-[10px] font-medium tracking-tight text-[#556157] hidden sm:block">
-              Intelligent Canteen Management
-            </span>
-          </div>
+          <span className="hidden sm:inline-flex">
+            <Logo />
+          </span>
+          <span className="inline-flex sm:hidden">
+            <Logo size={36} showText={false} />
+          </span>
         </a>
 
         {/* CENTER: Primary section links with rounded active indicator */}
@@ -187,8 +186,20 @@ export function Navbar() {
           })}
         </nav>
 
-        {/* RIGHT: Prominent Get Started CTA + mobile hamburger */}
-        <div className="flex items-center gap-2.5 shrink-0">
+        {/* RIGHT: GitHub repository link + Get Started CTA + mobile hamburger */}
+        <div className="flex items-center gap-2 shrink-0">
+          <a
+            href={GITHUB_REPO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View SmartServe source code on GitHub"
+            title="View SmartServe on GitHub"
+            className="hidden sm:inline-flex items-center justify-center gap-1.5 rounded-full border border-[#CEC4B2] bg-white px-3 xl:px-3.5 py-2.5 text-sm font-semibold text-[#12372A] hover:border-[#12372A] hover:bg-[#F5ECDC]/60 transition-colors whitespace-nowrap shrink-0"
+          >
+            <GitHubIcon className="h-4 w-4 shrink-0" />
+            <span className="hidden xl:inline">GitHub</span>
+          </a>
+
           <a
             href="#simulator"
             onClick={() => handleLinkClick('simulator')}
@@ -224,6 +235,19 @@ export function Navbar() {
             : 'max-h-0 opacity-0 pointer-events-none border-t-transparent'
         }`}
       >
+        <div className="flex items-center justify-between px-4 pt-3 pb-1 border-b border-[#E4DDD0]/60">
+          <a
+            href="#home"
+            tabIndex={mobileOpen ? 0 : -1}
+            onClick={() => handleLinkClick('home')}
+            className="inline-flex items-center gap-2 py-1"
+          >
+            <Logo size={36} showText={false} />
+            <span className="text-sm font-bold tracking-tight text-[#12372A]">
+              Menu
+            </span>
+          </a>
+        </div>
         <nav aria-label="Mobile navigation" className="px-4 py-4 space-y-1">
           {NAV_LINKS.map((link) => {
             const isActive = activeId === link.id;
@@ -250,7 +274,19 @@ export function Navbar() {
             );
           })}
 
-          <div className="pt-3 mt-2 border-t border-[#E4DDD0]">
+          <div className="pt-3 mt-2 border-t border-[#E4DDD0] space-y-2">
+            <a
+              href={GITHUB_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              tabIndex={mobileOpen ? 0 : -1}
+              onClick={() => setMobileOpen(false)}
+              className="flex w-full min-h-[44px] items-center justify-center gap-2 rounded-full border border-[#CEC4B2] bg-white px-5 py-2.5 text-sm font-semibold text-[#12372A] hover:border-[#12372A] hover:bg-[#F5ECDC]/60 transition-colors"
+            >
+              <GitHubIcon className="h-4 w-4 shrink-0" />
+              <span>View Source on GitHub</span>
+              <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            </a>
             <a
               href="#simulator"
               tabIndex={mobileOpen ? 0 : -1}

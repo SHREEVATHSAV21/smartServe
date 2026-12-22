@@ -1,5 +1,7 @@
 import React from 'react';
-import { TEAM_MEMBERS } from '../data/demoData';
+import { ArrowUpRight } from 'lucide-react';
+import { GITHUB_REPO_URL, TEAM_MEMBERS } from '../data/demoData';
+import { GitHubIcon } from './BrandMark';
 
 function DataDucksMotif() {
   return (
@@ -53,13 +55,23 @@ export function AboutTeamSection() {
               </p>
             </div>
 
-            <div className="shrink-0 font-mono text-xs text-[#FFF9EF]/85 space-y-1.5 lg:text-right">
+            <div className="shrink-0 font-mono text-xs text-[#FFF9EF]/85 space-y-2 lg:text-right flex flex-col lg:items-end items-start">
               <p className="rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 inline-block">
                 SANKALP 2.0 · SK-DE-03
               </p>
               <p className="text-[#FFF9EF]/75 text-[11px]">
                 MVGR College of Engineering (A)
               </p>
+              <a
+                href={GITHUB_REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF9EF] px-3.5 py-1.5 text-[11px] font-semibold text-[#12372A] hover:bg-[#F4A261] hover:text-[#12372A] transition-colors"
+              >
+                <GitHubIcon className="h-3.5 w-3.5 shrink-0" />
+                <span>View Source on GitHub</span>
+                <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              </a>
             </div>
           </div>
 

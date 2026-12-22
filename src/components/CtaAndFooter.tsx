@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import {
   ArrowRight,
+  ArrowUpRight,
   Check,
   Copy,
   Download,
@@ -10,11 +11,13 @@ import {
 } from 'lucide-react';
 import {
   DEMO_DATA_LABEL,
+  GITHUB_REPO_URL,
   MENU_BASELINES,
   type SampleCsvRow,
 } from '../data/demoData';
 import { formatSalesCsv, validateManualSalesInput } from '../utils/forecast';
-import { BrandMark } from './BrandMark';
+import { GitHubIcon } from './BrandMark';
+import Logo from './Logo.jsx';
 
 interface CtaAndFooterProps {
   onViewSampleCsv: () => void;
@@ -38,7 +41,7 @@ export function CtaAndFooter({ onViewSampleCsv }: CtaAndFooterProps) {
               the four-column CSV schema used by SmartServe.
             </p>
 
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <div className="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3.5">
               <a
                 href="#simulator"
                 className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full bg-[#12372A] px-6 py-3.5 text-sm font-semibold text-[#FFF9EF] hover:bg-[#1B4D3B] transition-colors whitespace-nowrap"
@@ -54,6 +57,16 @@ export function CtaAndFooter({ onViewSampleCsv }: CtaAndFooterProps) {
                 <FileSpreadsheet className="h-4 w-4" aria-hidden="true" />
                 View Sample CSV Format
               </button>
+              <a
+                href={GITHUB_REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-[#CEC4B2] bg-white px-6 py-3.5 text-sm font-semibold text-[#12372A] hover:border-[#12372A] hover:bg-[#F5ECDC]/60 transition-colors whitespace-nowrap"
+              >
+                <GitHubIcon className="h-4 w-4 shrink-0" />
+                GitHub Repository
+                <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </a>
             </div>
           </div>
         </div>
@@ -67,17 +80,9 @@ export function CtaAndFooter({ onViewSampleCsv }: CtaAndFooterProps) {
             <div className="md:col-span-5 space-y-2.5">
               <a
                 href="#home"
-                className="inline-flex items-center gap-2.5"
+                className="inline-flex items-center rounded-lg"
               >
-                <BrandMark />
-                <div className="leading-none">
-                  <span className="block text-lg font-bold tracking-tight text-[#12372A]">
-                    SmartServe
-                  </span>
-                  <span className="mt-0.5 block text-[11px] font-medium text-[#556157]">
-                    Intelligent Canteen Management
-                  </span>
-                </div>
+                <Logo />
               </a>
               <p className="max-w-sm text-sm leading-relaxed text-[#556157]">
                 Prepare smarter. Waste less. Serve better. Explainable demand
@@ -129,7 +134,19 @@ export function CtaAndFooter({ onViewSampleCsv }: CtaAndFooterProps) {
           </div>
 
           <div className="mt-10 pt-6 border-t border-[#E4DDD0] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 font-mono text-[11px] text-[#556157]">
-            <span>Problem ID: SK-DE-03 · Track: Data Engineering</span>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
+              <span>Problem ID: SK-DE-03 · Track: Data Engineering</span>
+              <a
+                href={GITHUB_REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-semibold text-[#12372A] hover:text-[#2E8B57] transition-colors"
+              >
+                <GitHubIcon className="h-3.5 w-3.5 shrink-0" />
+                <span>github.com/SHREEVATHSAV21/smartServe</span>
+                <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+              </a>
+            </div>
             <span>{DEMO_DATA_LABEL}</span>
           </div>
         </div>

@@ -51,13 +51,14 @@ export interface TeamMember {
 
 export const DEMO_DATA_LABEL = 'Illustrative demo data — not live canteen records.';
 export const SIMULATOR_BADGE_LABEL = 'Interactive Demo Data (Pilot Baseline)';
+export const GITHUB_REPO_URL = 'https://github.com/SHREEVATHSAV21/smartServe/tree/main';
 
 export const DISH_IMAGES = {
   biryani: '/src/assets/images/dish_veg_biryani_1797611320918.jpg',
   idliDosa: '/src/assets/images/dish_idli_dosa_1797611319095.jpg',
   meals: '/src/assets/images/dish_south_meals_1797611319924.jpg',
   friedRice: '/src/assets/images/dish_fried_rice_1797611322037.jpg',
-  kitchenPrep: '/src/assets/images/kitchen_prep_morning_1797611323187.jpg',
+  kitchenPrep: '/assets/aistudio/watermark-removed-Gemini_Generated_Image_f1f0f7f1105250de_d1c0fb64.png',
 } as const;
 
 export const SCENARIOS: Scenario[] = [

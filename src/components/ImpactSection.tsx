@@ -74,8 +74,9 @@ export function ImpactSection() {
             <div className="relative h-full min-h-[300px] rounded-2xl overflow-hidden border border-[#E4DDD0]">
               <DishPhoto
                 src={DISH_IMAGES.kitchenPrep}
-                alt="Organized modern campus canteen kitchen preparation counter in natural morning light"
+                alt="Campus canteen kitchen with commercial griddles, exhaust hood, staff preparing pots, and stainless steel prep table with batter and fresh ingredients"
                 className="h-full w-full"
+                objectPosition="center 60%"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D271E]/95 via-[#12372A]/75 to-transparent p-6 pt-16">
                 <p className="font-mono text-[11px] uppercase tracking-wider text-[#F4A261]">

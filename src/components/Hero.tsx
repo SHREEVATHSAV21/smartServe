@@ -13,17 +13,19 @@ import {
   AlertTriangle,
   ArrowDownRight,
   ArrowRight,
+  ArrowUpRight,
   CheckCircle2,
   Play,
 } from 'lucide-react';
 import {
   DEMO_DATA_LABEL,
+  GITHUB_REPO_URL,
   HERO_MINI_TREND,
   MENU_BASELINES,
   SCENARIOS,
 } from '../data/demoData';
 import { computeSimulationRows, summarizeSimulation } from '../utils/forecast';
-import { DishPhoto } from './BrandMark';
+import { DishPhoto, GitHubIcon } from './BrandMark';
 
 const HERO_PREVIEW_ITEMS = computeSimulationRows(MENU_BASELINES, SCENARIOS[0], {});
 const HERO_SUMMARY = summarizeSimulation(HERO_PREVIEW_ITEMS);
@@ -44,8 +46,20 @@ export function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left column: Value proposition */}
           <div className="lg:col-span-5 lg:pt-4 animate-fade-rise">
-            <div className="inline-flex items-center rounded-full border border-[#CEC4B2] bg-white px-3.5 py-1.5 font-mono text-[11px] font-medium tracking-wider text-[#12372A]">
-              SANKALP 2.0 · TRACK DE · SK-DE-03
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex items-center rounded-full border border-[#CEC4B2] bg-white px-3.5 py-1.5 font-mono text-[11px] font-medium tracking-wider text-[#12372A]">
+                SANKALP 2.0 · TRACK DE · SK-DE-03
+              </div>
+              <a
+                href={GITHUB_REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#12372A]/25 bg-[#EAF5EE] px-3 py-1.5 font-mono text-[11px] font-semibold text-[#12372A] hover:bg-[#12372A] hover:text-[#FFF9EF] hover:border-[#12372A] transition-colors whitespace-nowrap"
+              >
+                <GitHubIcon className="h-3.5 w-3.5 shrink-0" />
+                <span>GitHub Repo</span>
+                <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+              </a>
             </div>
 
             <h1 className="mt-6 text-[clamp(2.25rem,4.1vw,3.5rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-[#12372A]">
