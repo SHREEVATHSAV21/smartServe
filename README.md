@@ -242,9 +242,9 @@ We aim to explore additional capabilities as SmartServe develops:
 
 ---
 
-## 👨‍💻 Team BiriyaniByte
+## 👨‍💻 Team DataDucks
 
-Built by **Team BiriyaniByte** for SANKALP 2.0.
+Built by **Team DataDucks** for SANKALP 2.0.
 
 | Member | Responsibility |
 |---|---|
@@ -259,7 +259,7 @@ Built by **Team BiriyaniByte** for SANKALP 2.0.
 | Detail | Information |
 |---|---|
 | Project Name | SmartServe |
-| Team Name | BiriyaniByte |
+| Team Name | DataDucks |
 | Hackathon | SANKALP 2.0 |
 | Institution | MVGR College of Engineering (A) |
 | Problem ID | SK-DE-03 |
@@ -285,11 +285,11 @@ We believe better information can lead to better everyday decisions.
 With SmartServe, we aim to make canteen preparation more organised, improve food availability, and reduce avoidable food waste through practical technology.
 
 <p align="center">
-  <b>SmartServe × BiriyaniByte</b>
+  <b>SmartServe × DataDucks</b>
   <br/>
   <i>Prepare Smarter. Waste Less. Serve Better.</i>
 </p>
 
 <p align="center">
-  Made with ❤️ by Team BiriyaniByte
+  Made with ❤️ by Team DataDucks
 </p>
