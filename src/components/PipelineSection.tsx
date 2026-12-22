@@ -2,13 +2,15 @@ import React from 'react';
 import {
   ArrowDown,
   ArrowRight,
+  ArrowUpRight,
   Database,
   FileSpreadsheet,
   Filter,
   SlidersHorizontal,
   UserCheck,
 } from 'lucide-react';
-import { PLANNED_STACK } from '../data/demoData';
+import { GITHUB_REPO_URL, PLANNED_STACK } from '../data/demoData';
+import { GitHubIcon } from './BrandMark';
 
 const PIPELINE_NODES = [
   {
@@ -50,17 +52,29 @@ export function PipelineSection() {
       className="py-16 sm:py-20 lg:py-24 scroll-mt-16 border-t border-[#E4DDD0] bg-[#F5ECDC]/45"
     >
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
-          <p className="font-mono text-xs font-medium tracking-wider text-[#2E8B57]">
-            05 / DATA PIPELINE &amp; TECH STACK
-          </p>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#12372A]">
-            Lightweight, Transparent Data Engineering.
-          </h2>
-          <p className="mt-3 text-base leading-relaxed text-[#556157]">
-            Designed to stay easy to inspect, audit, and run on modest campus
-            hardware without complex cloud dependencies.
-          </p>
+        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+          <div className="max-w-2xl">
+            <p className="font-mono text-xs font-medium tracking-wider text-[#2E8B57]">
+              05 / DATA PIPELINE &amp; TECH STACK
+            </p>
+            <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#12372A]">
+              Lightweight, Transparent Data Engineering.
+            </h2>
+            <p className="mt-3 text-base leading-relaxed text-[#556157]">
+              Designed to stay easy to inspect, audit, and run on modest campus
+              hardware without complex cloud dependencies.
+            </p>
+          </div>
+          <a
+            href={GITHUB_REPO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 self-start md:self-auto rounded-full border border-[#CEC4B2] bg-white px-4 py-2 font-mono text-xs font-semibold text-[#12372A] hover:border-[#12372A] hover:bg-[#EAF5EE] transition-colors whitespace-nowrap shrink-0"
+          >
+            <GitHubIcon className="h-3.5 w-3.5 shrink-0" />
+            <span>Inspect Source on GitHub</span>
+            <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+          </a>
         </div>
 
         {/* Horizontal pipeline flow (stacked on mobile) */}

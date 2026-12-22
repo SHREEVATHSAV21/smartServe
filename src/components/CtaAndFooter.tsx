@@ -106,6 +106,18 @@ export function CtaAndFooter({ onViewSampleCsv }: CtaAndFooterProps) {
                 <li><a href="#simulator" className="hover:text-[#12372A] transition-colors">Dashboard</a></li>
                 <li><a href="#impact" className="hover:text-[#12372A] transition-colors">Impact</a></li>
                 <li><a href="#about" className="hover:text-[#12372A] transition-colors">About Us</a></li>
+                <li>
+                  <a
+                    href={GITHUB_REPO_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-[#12372A] hover:text-[#2E8B57] transition-colors"
+                  >
+                    <GitHubIcon className="h-3.5 w-3.5 shrink-0" />
+                    <span>GitHub Repository</span>
+                    <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+                  </a>
+                </li>
               </ul>
             </nav>
 

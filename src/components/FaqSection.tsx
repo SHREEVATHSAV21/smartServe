@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
-import { FAQ_ITEMS } from '../data/demoData';
+import { ArrowUpRight, ChevronDown } from 'lucide-react';
+import { FAQ_ITEMS, GITHUB_REPO_URL } from '../data/demoData';
+import { GitHubIcon } from './BrandMark';
 
 export function FaqSection() {
   const [openId, setOpenId] = useState<string>(FAQ_ITEMS[0].id);
@@ -61,6 +62,20 @@ export function FaqSection() {
             );
           })}
         </div>
+
+        <p className="mt-6 text-center text-xs sm:text-sm text-[#556157]">
+          Looking for architecture details or setup instructions?{' '}
+          <a
+            href={GITHUB_REPO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 font-semibold text-[#12372A] hover:text-[#2E8B57] underline underline-offset-4 decoration-[#CEC4B2] hover:decoration-[#2E8B57] transition-colors"
+          >
+            <GitHubIcon className="h-3.5 w-3.5 shrink-0" />
+            <span>Browse source &amp; README on GitHub</span>
+            <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+          </a>
+        </p>
       </div>
     </section>
   );
