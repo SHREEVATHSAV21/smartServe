@@ -25,21 +25,19 @@ Instead of depending entirely on guesswork, SmartServe brings demand estimation 
 
 ## 📸 Project Preview
 
+## 📸 Project Preview
+
 ### 1. Landing Page
 
 The landing page introduces SmartServe, its purpose, and its approach to improving canteen preparation planning.
 
-\<p align="center">
-  \<img src="./screenshots/homepage.png" />
-\</p>
+![SmartServe Landing Page](screenshots/homepage.png)
 
 ### 2. Interactive Dashboard
 
 The interactive dashboard allows users to explore different campus-day scenarios, adjust preparation quantities, and understand demand-planning outcomes.
 
-\<p align="center">
-&#x20; \<img src="./screenshots/dashboard.png" width="100%" alt="SmartServe Interactive Dashboard"/>
-\</p>
+![SmartServe Interactive Dashboard](screenshots/dashboard.png)
 
 **Dashboard Highlights:**
 
@@ -56,8 +54,7 @@ The interactive dashboard allows users to explore different campus-day scenarios
 
 The architecture illustrates how SmartServe processes canteen information and converts it into actionable preparation recommendations.
 
-\<p align="center">   \<img src="./screenshots/architecture.jpg" width="100%" alt="SmartServe System Architecture"/> \</p>
-
+![SmartServe System Architecture](screenshots/architecture.jpg)
 
 ---
 
