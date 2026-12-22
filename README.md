@@ -10,10 +10,10 @@ Instead of depending entirely on guesswork, SmartServe brings demand estimation 
 
 <p align="center">
   <a href="https://smartserve-nine.vercel.app/">
-    <img src="https://img.shields.io/badge/Live%20Demo-SmartServe-174B38?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
+    <img src="[https://img.shields.io/badge/Live%20Demo-SmartServe-174B38?style=for-the-badge&logo=vercel&logoColor=white](https://smartserve-nine.vercel.app/)" alt="Live Demo"/>
   </a>
-  <img src="https://img.shields.io/badge/Project-SANKALP%202.0-orange?style=for-the-badge" alt="SANKALP 2.0"/>
-  <img src="https://img.shields.io/badge/Problem-SK--DE--03-green?style=for-the-badge" alt="SK-DE-03"/>
+  <img src="https://sankalp2027.vercel.app/#top" alt="SANKALP 2.0"/>
+  <img src="[https://img.shields.io/badge/Problem-SK--DE--03-green?style=for-the-badge](https://sankalp2027.vercel.app/#problems)" alt="SK-DE-03"/>
 </p>
 
 <p align="center">
